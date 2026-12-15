@@ -110,7 +110,7 @@ mysql -u root -p ecommerce_restore < ecommerce_backup.sql
 
 ## Autor
 
-Ronaldo Oliveira
+Rodrigo Oliveira
 
 ---
 
